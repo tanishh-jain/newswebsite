@@ -1,0 +1,266 @@
+{
+    "status": "ok",
+    "totalResults": 32,
+    "articles": [
+      {
+        "source": {
+          "id": "usa-today",
+          "name": "USA Today"
+        },
+        "author": ", USA TODAY",
+        "title": "Ozempic and Wegovy linked to optic nerve stroke, possible blindness - USA TODAY",
+        "description": "A study found semaglutide users are likelier experience a stroke of the optic nerve that causes blindness.",
+        "url": "https://www.usatoday.com/story/news/health/2024/07/03/ozempic-wegovy-optic-nerve-stroke-blindness/74278241007/",
+        "urlToImage": "https://www.gannett-cdn.com/authoring/authoring-images/2024/07/03/USAT/74287585007-usatsi-21519642.jpg?auto=webp&crop=3599,2025,x0,y187&format=pjpg&width=1200",
+        "publishedAt": "2024-07-05T14:35:54Z",
+        "content": "Patients who took the frequently prescribed diabetes and weight-loss drugs Ozempic and Wegovy faced a greater risk of a stroke of the optic nerve, which can lead to blindness, according to a new stud… [+4957 chars]"
+      },
+      {
+        "source": {
+          "id": "associated-press",
+          "name": "Associated Press"
+        },
+        "author": "BRIAN MELLEY, JILL LAWLESS",
+        "title": "UK elections: Starmer will be next prime minister, Sunak resigns - The Associated Press",
+        "description": "British Prime Minister Keir Starmer says he will lead a “government of service” on a mission of national renewal in his first official remarks after his Labour Party swept to power in a landslide victory after more than a decade in opposition. Starmer led his…",
+        "url": "https://apnews.com/article/uk-elections-2024-result-labour-starmer-exit-sunak-e94f379ea893ec17711fd82cec03b603",
+        "urlToImage": "https://dims.apnews.com/dims4/default/222b284/2147483647/strip/true/crop/3448x1940+0+234/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F55%2Fb2%2F4aca760376d40642180574832162%2Ff2786f1e34ec45498d9832f00e09b755",
+        "publishedAt": "2024-07-05T14:32:00Z",
+        "content": "LONDON (AP) British Prime Minister Keir Starmer said he would lead a government of service on a mission of national renewal in his first official remarks Friday after his Labour Party swept to power … [+7425 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "BBC News"
+        },
+        "author": null,
+        "title": "California wildfires: Nearly 30,000 evacuated - BBC.com",
+        "description": "Officials warn residents not to use fireworks on 4 July because of risk of starting more blazes.",
+        "url": "https://www.bbc.com/news/articles/c10lve5zr81o",
+        "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/376e/live/382fb7b0-3a0a-11ef-a044-9d4367d5b599.jpg",
+        "publishedAt": "2024-07-05T14:15:52Z",
+        "content": "By Mallory Moench, BBC News\r\nThousands of people in northern California have been told to leave their homesas wildfires grow across the state during a heatwave.\r\nAbout 28,000 people were under evacua… [+3842 chars]"
+      },
+      {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": null,
+        "title": "Hurricane Beryl Striking Cancún, Cozumel, Mexico | Weather.com - The Weather Channel",
+        "description": null,
+        "url": "https://admin.google.com/ServiceNotAllowed",
+        "urlToImage": null,
+        "publishedAt": "2024-07-05T14:11:00Z",
+        "content": "We are sorry, but you do not have access to Google News. Some reasons why you may not have access: \r\n\u003Cul\u003E\u003Cli\u003EYour account is managed by an organization that has this service turned off for its users.… [+306 chars]"
+      },
+      {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": "New York Post ",
+        "title": "Livvy Dunne, SI Swimsuit models stun at Michael Rubin's white party - New York Post ",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMiZ2h0dHBzOi8vbnlwb3N0LmNvbS8yMDI0LzA3LzA1L3Nwb3J0cy9saXZ2eS1kdW5uZS1zaS1zd2ltc3VpdC1tb2RlbHMtc3R1bi1hdC1taWNoYWVsLXJ1Ymlucy13aGl0ZS1wYXJ0eS_SAQA?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2024-07-05T14:07:00Z",
+        "content": null
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Page Six"
+        },
+        "author": "Caroline Blair",
+        "title": "Paige DeSorbo predicted Lindsay Hubbard's pregnancy less than a year ago - Page Six",
+        "description": "The “Summer House” star stunned her Instagram followers Thursday when she announced that she and her mystery boyfriend are expecting their first child.",
+        "url": "https://pagesix.com/2024/07/05/parents/paige-desorbo-predicted-lindsay-hubbards-pregnancy/",
+        "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2024/07/84973309.jpg?quality=75&strip=all&w=1024",
+        "publishedAt": "2024-07-05T13:53:00Z",
+        "content": "She’s a podcaster and a psychic.\r\nShortly after Lindsay Hubbard announced her pregnancy, fans recalled Paige DeSorbo predicting less than a year ago that her “Summer House” co-star would have a baby.… [+4024 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Yahoo Entertainment"
+        },
+        "author": null,
+        "title": "June jobs report: US labor market adds 206,000 jobs, unemployment rate rises to 4.1% - Yahoo Finance",
+        "description": null,
+        "url": "https://finance.yahoo.com/news/june-jobs-report-us-labor-market-adds-206000-jobs-unemployment-rate-rises-to-41-112324134.html",
+        "urlToImage": null,
+        "publishedAt": "2024-07-05T13:47:25Z",
+        "content": "If you click 'Accept all', we and our partners, including 238 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+678 chars]"
+      },
+      {
+        "source": {
+          "id": "usa-today",
+          "name": "USA Today"
+        },
+        "author": "Dinah Voyles Pulver, Taylor Ardrey",
+        "title": "Shark attacks swimmers in South Padre Island, Texas leaving 2 hurt - USA TODAY",
+        "description": "A shark attack on South Padre Island, Texas, leaves two swimmers injured. Authorities say that two others encountered the shark.",
+        "url": "https://www.usatoday.com/story/news/nation/2024/07/05/shark-attack-south-padre-island-texas/74305377007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2024/07/05/USAT/74307345007-1238426202.jpg?crop=4255,2394,x0,y0&width=3200&height=1801&format=pjpg&auto=webp",
+        "publishedAt": "2024-07-05T13:12:41Z",
+        "content": "A Fourth of July at the beach went awry due to a shark attack on South Padre Island, a popular tourist destination on the Southeast Texas Coast. Two people were bitten by a shark, and beachgoers were… [+5019 chars]"
+      },
+      {
+        "source": {
+          "id": "reuters",
+          "name": "Reuters"
+        },
+        "author": "Reuters",
+        "title": "Papal arch enemy Archbishop Vigano found guilty of schism and excommunicated - Reuters",
+        "description": null,
+        "url": "https://www.reuters.com/world/europe/papal-enemy-archbishop-vigano-found-guilty-schism-excommunicated-2024-07-05/",
+        "urlToImage": null,
+        "publishedAt": "2024-07-05T13:00:00Z",
+        "content": null
+      },
+      {
+        "source": {
+          "id": "the-verge",
+          "name": "The Verge"
+        },
+        "author": "Joanna Nelius",
+        "title": "We tested over a dozen laptops to see how Snapdragon compares to Intel, AMD, and Apple’s chips - The Verge",
+        "description": "We tested every chip against the Intel Core Ultra, AMD Ryzen 8000, and Apple M3 in over a dozen laptops from Acer, Apple, Dell, Lenovo, Microsoft, and Samsung.",
+        "url": "https://www.theverge.com/24191671/copilot-plus-pcs-laptops-qualcomm-intel-amd-apple",
+        "urlToImage": "https://cdn.vox-cdn.com/thumbor/E5Ial285bjCAQxP319fZ-S8lB1U=/0x0:6000x4000/1200x628/filters:focal(3000x2000:3001x2001)/cdn.vox-cdn.com/uploads/chorus_asset/file/25517086/Qualcomm_benchmarks_hero.jpg",
+        "publishedAt": "2024-07-05T13:00:00Z",
+        "content": "We tested every Snapdragon X chip against the Intel Core Ultra, AMD Ryzen 8000, and Apple M3.\r\nByJoanna Nelius, laptop reviewer. She has covered consumer technology, with an emphasis on PC gaming, si… [+17342 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Yahoo Entertainment"
+        },
+        "author": null,
+        "title": "Emiliano Martínez saves Argentina after Lionel Messi misses penalty kick in Copa América shootout - Yahoo Sports",
+        "description": null,
+        "url": "https://sports.yahoo.com/emiliano-martinez-saves-argentina-after-lionel-messi-misses-penalty-kick-in-copa-america-shootout-031414063.html",
+        "urlToImage": null,
+        "publishedAt": "2024-07-05T12:50:37Z",
+        "content": "If you click 'Accept all', we and our partners, including 238 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+678 chars]"
+      },
+      {
+        "source": {
+          "id": "the-washington-post",
+          "name": "The Washington Post"
+        },
+        "author": "Steven Petrow",
+        "title": "Kate Middleton, other celebrity diagnoses may stoke public’s cancer fears - The Washington Post",
+        "description": "Cancer fear is strong even as cancer deaths decline and therapies have gotten better.",
+        "url": "https://www.washingtonpost.com/wellness/2024/07/05/cancer-phobia-mortality-treatment-fears/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/SVFNJOT2TWT6E3I7C7PDDDR2DM_size-normalized.jpg&w=1440",
+        "publishedAt": "2024-07-05T12:32:53Z",
+        "content": "Lets start with the good news: Cancer deaths are down, almost one-third since 1991, according to the American Cancer Society. And now the bad: Cancer fear is not. In fact, experts say cancerphobia se… [+6404 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "New York Post"
+        },
+        "author": "Bradley Locker",
+        "title": "Warriors land Buddy Hield trade as roster takes shape after Klay Thompson exit - New York Post ",
+        "description": "The Warriors have locked down their Klay Thompson replacement.",
+        "url": "https://nypost.com/2024/07/05/sports/warriors-finalize-buddy-hield-trade-after-klay-thompson-exit/",
+        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2024/07/newspress-collage-lm57gw3yd-1720181471750.jpg?quality=75&strip=all&1720167120&w=1024",
+        "publishedAt": "2024-07-05T12:13:00Z",
+        "content": "The Warriors have locked down a potential Klay Thompson replacement.\r\nOn Thursday, multiple outlets reported that Golden State would be acquiring 31-year-old shooting guard Buddy Hield in a sign-and-… [+2133 chars]"
+      },
+      {
+        "source": {
+          "id": "cnn",
+          "name": "CNN"
+        },
+        "author": "Nathaniel Meyersohn, Jordan Valinsky",
+        "title": "Saks Fifth Avenue and Amazon are buying Neiman Marcus - CNN",
+        "description": "Saks Fifth Avenue and Neiman Marcus plan to create a luxury department store empire. And Amazon wants to help.",
+        "url": "https://www.cnn.com/2024/07/05/business/saks-fifth-avenue-neiman-marcus-amazon/index.html",
+        "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1448861787-copy.jpg?c=16x9&q=w_800,c_fill",
+        "publishedAt": "2024-07-05T11:10:00Z",
+        "content": "Saks Fifth Avenue and Neiman Marcus are merging to create a luxury department store empire. And Amazon wants to help.\r\nSaks owner HBC announced a deal Thursday to acquire Neiman Marcus for $2.65 bill… [+3233 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Financial Times"
+        },
+        "author": "Malcolm Moore",
+        "title": "Shell expects hit of up to $1bn on stalled biofuel plant - Financial Times",
+        "description": "Oil major paused work on Rotterdam project this week amid difficult market",
+        "url": "https://www.ft.com/content/76d68829-8351-474b-8ee2-5f0166b78cbc",
+        "urlToImage": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fwww.ft.com%2F__origami%2Fservice%2Fimage%2Fv2%2Fimages%2Fraw%2Fhttps%253A%252F%252Fd1e00ek4ebabms.cloudfront.net%252Fproduction%252F5e1ad1f2-c6c7-4b97-9fd7-6de07f6f92cc.jpg%3Fsource%3Dnext-article%26fit%3Dscale-down%26quality%3Dhighest%26width%3D700%26dpr%3D1?source=next-opengraph&fit=scale-down&width=900",
+        "publishedAt": "2024-07-05T10:56:54Z",
+        "content": "Shell will take a hit of up to $1bn on one of its biggest energy transition projects, a stalled plant in Rotterdam that was intended to convert waste into jet fuel and biodiesel. \r\nThis week, the oil… [+2384 chars]"
+      },
+      {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": "Evening Standard",
+        "title": "Germany XI vs Spain: Confirmed team news and predicted lineup - Evening Standard",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMijgFodHRwczovL3d3dy5zdGFuZGFyZC5jby51ay9zcG9ydC9mb290YmFsbC9nZXJtYW55LXhpLXZzLXNwYWluLWNvbmZpcm1lZC10ZWFtLW5ld3MtcHJlZGljdGVkLWxpbmV1cC1pbmp1cnktbGF0ZXN0LWV1cm8tMjAyNC10b2RheS1iMTE2ODQ1NC5odG1s0gEA?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2024-07-05T10:26:34Z",
+        "content": null
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "CNBC"
+        },
+        "author": "April Roach",
+        "title": "Outgoing UK PM Rishi Sunak quits as Conservative Party leader after crushing election defeat - CNBC",
+        "description": "Outgoing UK Prime Minister Rishi Sunak will step down as leader of the Conservative Party after the Labour Party secured a landslide victory in the election.",
+        "url": "https://www.cnbc.com/2024/07/05/uk-election-rishi-sunak-to-step-down-as-conservative-party-leader-.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108001939-1720173219957-gettyimages-2159986031-ln3_9678.jpeg?v=1720173279&w=1920&h=1080",
+        "publishedAt": "2024-07-05T10:04:24Z",
+        "content": "LONDON - Outgoing UK Prime Minister Rishi Sunak on Friday said he will step down as the leader of the Conservative Party after the opposition Labour Party secured a landslide victory in Thursday's na… [+1942 chars]"
+      },
+      {
+        "source": {
+          "id": "google-news",
+          "name": "Google News"
+        },
+        "author": "CNBC",
+        "title": "Can Israel's Iron Dome be overrun? System's capabilities in focus amid rising risk of war with Hezbollah - CNBC",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMiXWh0dHBzOi8vd3d3LmNuYmMuY29tLzIwMjQvMDcvMDUvaXNyYWVsLWhlemJvbGxhaC13YXItcmlzay1yaXNlcy1jYW4taXJvbi1kb21lLWJlLW92ZXJydW4uaHRtbNIBYWh0dHBzOi8vd3d3LmNuYmMuY29tL2FtcC8yMDI0LzA3LzA1L2lzcmFlbC1oZXpib2xsYWgtd2FyLXJpc2stcmlzZXMtY2FuLWlyb24tZG9tZS1iZS1vdmVycnVuLmh0bWw?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2024-07-05T10:00:05Z",
+        "content": null
+      },
+      {
+        "source": {
+          "id": "usa-today",
+          "name": "USA Today"
+        },
+        "author": "Jay Stahl, Naledi Ushe",
+        "title": "Vanessa Hudgens gives birth to baby with husband Cole Tucker - USA TODAY",
+        "description": "Vanessa Hudgens is starting something new. The \"High School Musical\" alum welcomed her first baby with MLB player and husband Cole Tucker.",
+        "url": "https://www.usatoday.com/story/entertainment/celebrities/2024/07/04/vanessa-hudgens-baby-cole-tucker/74300209007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2024/03/10/USAT/72923545007-xxx-oscars-2024-dm-038.jpg?crop=3275,1842,x0,y199&width=3200&height=1800&format=pjpg&auto=webp",
+        "publishedAt": "2024-07-05T08:55:02Z",
+        "content": "Vanessa Hudgens is a mom!\r\nThe \"High School Musical\" actress and her MLB shortstop husband Cole Tucker were seen leaving a hospital in Santa Monica, California, on Wednesday, according to photos publ… [+3353 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Hindustan Times"
+        },
+        "author": "Aditi Srivastava",
+        "title": "Ben Affleck is finally smiling again, enjoying 4th July with kids; 'sombre' Jennifer Lopez spends time alone - Hindustan Times",
+        "description": "Ben Affleck seen happy with kids on Fourth of July as Jennifer Lopez vacations solo in the Hamptons | Hollywood",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/ben-affleck-is-finally-smiling-again-enjoying-4th-july-with-kids-sombre-jennifer-lopez-spends-time-alone-101720153955838.html",
+        "urlToImage": "https://images.hindustantimes.com/img/2024/07/05/1600x900/affleck_1720155060733_1720155068150.jpg",
+        "publishedAt": "2024-07-05T04:55:05Z",
+        "content": "Ben Affleck traded frowns for fireworks. The actor, recently dogged by rumours surrounding his marital status, was all smiles as he spent the Fourth of July with his kids in Los Angeles. However, the… [+1938 chars]"
+      }
+    ]
+  }
